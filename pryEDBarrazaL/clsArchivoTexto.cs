@@ -1,0 +1,50 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.IO; //Agregamos la librería para trabajar con archivos
+using System.Windows.Forms; //Agregamos la librería para trabajar con ListBox
+
+namespace pryEDBarrazaL
+{
+    internal class clsArchivoTexto
+    {
+        public string nombreArchivo = "Colores.txt";//Creamos una variable pública para guardar el nombre del archivo
+
+        public void grabar() 
+        {
+            StreamWriter AD = new StreamWriter(nombreArchivo, true); //Abrir AD para escribir en el archivo
+            AD.WriteLine("Hola!!!!");//Escribir en el archivo + <ENTER>
+            AD.Close(); //Cerrar AD para que se guarde el archivo
+        }
+        public void grabar(string Dato)
+        {
+            StreamWriter AD = new StreamWriter(nombreArchivo, true); //Abrir AD para escribir en el archivo
+            AD.WriteLine(Dato);//Escribir en el archivo + <ENTER>
+            AD.Close(); //Cerrar AD para que se guarde el archivo
+        }
+        public void grabar(string Codigo, string Nombre)
+        {
+            StreamWriter AD = new StreamWriter(nombreArchivo, true);//Abrir AD para escribir en el archivo
+            AD.Write(Codigo);//Escribir en el archivo sin <ENTER>
+            AD.Write(";");//Escribe punto y coma sin <ENTER>
+            AD.WriteLine(Nombre);//Escribir en el archivo + <ENTER>
+            AD.Close(); //Cerrar AD para que se guarde el archivo
+        }
+
+        public void recorrer(ListBox lst)
+        {
+            string DatoLeido;
+            lst.Items.Clear(); //Limpiar el ListBox para evitar duplicados
+            StreamReader AD = new StreamReader(nombreArchivo); //Abrir AD para leer el archivo
+            DatoLeido = AD.ReadLine(); //Leer la primera línea del archivo
+            while (DatoLeido != null) //Mientras no se llegue al final del archivo
+            {
+                lst.Items.Add(DatoLeido); //Agregar el dato leído al ListBox
+                DatoLeido = AD.ReadLine(); //Leer la siguiente línea del archivo
+            }
+            AD.Close(); //Cerrar AD para liberar recursos
+        }
+    }
+}
