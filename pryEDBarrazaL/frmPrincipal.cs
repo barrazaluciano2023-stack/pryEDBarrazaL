@@ -55,5 +55,11 @@ namespace pryEDBarrazaL
             frmClientes frmClientes = new frmClientes();
             frmClientes.ShowDialog();
         }
+
+        private void alumnosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmAlumnos frmAlumnos = new frmAlumnos();
+            frmAlumnos.ShowDialog();
+        }
     }
 }

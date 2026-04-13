@@ -117,4 +117,19 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="label1.Text" xml:space="preserve">
+    <value>sistema de gestión integral implementado en C#, orientado a optimizar y automatizar los procesos operativos 
+de una organización. La aplicación ha sido diseñada bajo un enfoque modular, permitiendo la escalabilidad 
+y el mantenimiento eficiente del código. El sistema permite la administración centralizada  de información 
+relevante, incluyendo el registro, actualización y consulta de datos. Se implementan funcionalidades clave 
+ como el control de operaciones, validación de datos en tiempo real y generación de reportes, brindando 
+soporte a la toma de decisiones. Desde el punto de vista técnico, se utilizan buenas prácticas de desarrollo, 
+tales como la separación de responsabilidades, manejo adecuado de  excepciones y validaciones robustas 
+mediante métodos como TryParse, garantizando la integridad de los datos ingresados por el usuario.
+
+Desarrollador: Barraza luciano
+
+Institución: IES siglo 21
+</value>
+  </data>
 </root>
