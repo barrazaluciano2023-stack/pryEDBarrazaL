@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace pryEDBarrazaL
+namespace pryEDBarrazaL 
 {
     public partial class frmColores : Form
     {

@@ -32,6 +32,16 @@ namespace pryEDBarrazaL
             AD.WriteLine(Nombre);//Escribir en el archivo + <ENTER>
             AD.Close(); //Cerrar AD para que se guarde el archivo
         }
+        public void grabar(string dato1, string dato2, string dato3)
+        {
+            StreamWriter AD = new StreamWriter(nombreArchivo, true);//Abrir AD para escribir en el archivo
+            AD.Write(dato1);//Escribir en el archivo sin <ENTER>
+            AD.Write(";");//Escribe punto y coma sin <ENTER>
+            AD.Write(dato2);//Escribir en el archivo sin <ENTER>
+            AD.Write(";");//Escribe punto y coma sin <ENTER>
+            AD.WriteLine(dato3);//Escribir en el archivo + <ENTER>
+            AD.Close(); //Cerrar AD para que se guarde el archivo
+        }
 
         public void recorrer(ListBox lst)
         {
@@ -58,6 +68,20 @@ namespace pryEDBarrazaL
                 DatoLeido = AD.ReadLine(); //Leer la siguiente línea del archivo
             }
             AD.Close(); //Cerrar AD para liberar recursos
-        }
-    }
+                }
+             public void recorrer(ComboBox cmb )
+                {
+                    String DatoLeido;
+                    cmb.Items.Clear(); //Limpiar la grilla para evitar duplicados
+                    StreamReader AD = new StreamReader(nombreArchivo); //Abrir AD para leer el archivo
+                    DatoLeido = AD.ReadLine(); //Leer la primera línea del archivo
+                    while (DatoLeido != null)
+                    {
+                        cmb.Items.Add(DatoLeido.Split(';')[1]); //Agregar el dato leído a la grilla, separando por punto y coma y tomando el segundo elemento
+                        DatoLeido = AD.ReadLine(); //Leer la siguiente línea del archivo
+                    }
+                    AD.Close(); //Cerrar AD para liberar recursos
+                    cmb.SelectedIndex = 0; //Seleccionar el primer elemento del ComboBox
+                }
+            }
 }

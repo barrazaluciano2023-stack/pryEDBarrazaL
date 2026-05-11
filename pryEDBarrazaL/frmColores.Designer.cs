@@ -37,7 +37,7 @@
             // 
             // btnListar
             // 
-            this.btnListar.Location = new System.Drawing.Point(97, 135);
+            this.btnListar.Location = new System.Drawing.Point(35, 127);
             this.btnListar.Name = "btnListar";
             this.btnListar.Size = new System.Drawing.Size(84, 37);
             this.btnListar.TabIndex = 0;
@@ -46,7 +46,7 @@
             // 
             // btnGrabarColor
             // 
-            this.btnGrabarColor.Location = new System.Drawing.Point(262, 135);
+            this.btnGrabarColor.Location = new System.Drawing.Point(200, 127);
             this.btnGrabarColor.Name = "btnGrabarColor";
             this.btnGrabarColor.Size = new System.Drawing.Size(84, 37);
             this.btnGrabarColor.TabIndex = 1;
@@ -57,15 +57,15 @@
             // lstColores
             // 
             this.lstColores.FormattingEnabled = true;
-            this.lstColores.Location = new System.Drawing.Point(97, 210);
+            this.lstColores.Location = new System.Drawing.Point(35, 202);
             this.lstColores.Name = "lstColores";
-            this.lstColores.Size = new System.Drawing.Size(249, 121);
+            this.lstColores.Size = new System.Drawing.Size(249, 225);
             this.lstColores.TabIndex = 2;
             // 
             // lblNombre
             // 
             this.lblNombre.AutoSize = true;
-            this.lblNombre.Location = new System.Drawing.Point(94, 79);
+            this.lblNombre.Location = new System.Drawing.Point(32, 71);
             this.lblNombre.Name = "lblNombre";
             this.lblNombre.Size = new System.Drawing.Size(47, 13);
             this.lblNombre.TabIndex = 3;
@@ -73,16 +73,16 @@
             // 
             // txtNombreColor
             // 
-            this.txtNombreColor.Location = new System.Drawing.Point(169, 76);
+            this.txtNombreColor.Location = new System.Drawing.Point(85, 64);
             this.txtNombreColor.Name = "txtNombreColor";
-            this.txtNombreColor.Size = new System.Drawing.Size(177, 20);
+            this.txtNombreColor.Size = new System.Drawing.Size(199, 20);
             this.txtNombreColor.TabIndex = 4;
             // 
             // frmColores
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(465, 450);
+            this.ClientSize = new System.Drawing.Size(318, 450);
             this.Controls.Add(this.txtNombreColor);
             this.Controls.Add(this.lblNombre);
             this.Controls.Add(this.lstColores);

@@ -18,11 +18,11 @@ namespace pryEDBarrazaL
             InitializeComponent();
         }
 
-        private void btnGrabar_Click(object sender, EventArgs e)
+        private void btnGrabarAlumno_Click(object sender, EventArgs e)
         {
             clsArchivoTexto x = new clsArchivoTexto();
             x.nombreArchivo = "Alumnos.csv";
-            x.grabar(txtCodigo.Text + ";" + txtNombreAlumno.Text + ";" + lstCarrera.Text);
+            x.grabar(txtCodigoAlumno.Text + ";" + txtNombreAlumno.Text + ";" + cmbCarrera.Text);
             x.recorrer(dgvAlumnos);
             MessageBox.Show("Alumno grabado correctamente");
         }
@@ -31,14 +31,8 @@ namespace pryEDBarrazaL
         {
             clsArchivoTexto x = new clsArchivoTexto();
             x.nombreArchivo = "Alumnos.csv";
-            if (File.Exists(x.nombreArchivo))
-            {
-                x.recorrer(dgvAlumnos);
-            }
-            else
-            {
-                MessageBox.Show("No se encontró el archivo Alumnos.csv");
-            }
+            if (File.Exists(x.nombreArchivo)) x.recorrer(dgvAlumnos); x.recorrer(cmbCarrera);
+            
         }
     }
 }

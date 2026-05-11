@@ -33,14 +33,8 @@ namespace pryEDBarrazaL
         {
             clsArchivoTexto x = new clsArchivoTexto();
             x.nombreArchivo = "Clientes.csv";
-            if(File.Exists(x.nombreArchivo))
-            {
-                x.recorrer(dgvClientes);
-            }
-             else
-            {
-                MessageBox.Show("No se encontró el archivo Clientes.csv");
-            }
+            if(File.Exists(x.nombreArchivo)) x.recorrer(dgvClientes);
+           
         }
     }
 }

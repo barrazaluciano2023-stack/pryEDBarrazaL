@@ -61,5 +61,16 @@ namespace pryEDBarrazaL
             frmAlumnos frmAlumnos = new frmAlumnos();
             frmAlumnos.ShowDialog();
         }
+
+        private void frmPrincipal_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void colaToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmCola frmCola = new frmCola();
+            frmCola.ShowDialog();
+        }
     }
 }

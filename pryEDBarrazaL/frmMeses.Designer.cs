@@ -37,7 +37,7 @@
             // 
             // txtNombre
             // 
-            this.txtNombre.Location = new System.Drawing.Point(161, 98);
+            this.txtNombre.Location = new System.Drawing.Point(109, 72);
             this.txtNombre.Name = "txtNombre";
             this.txtNombre.Size = new System.Drawing.Size(177, 20);
             this.txtNombre.TabIndex = 9;
@@ -45,7 +45,7 @@
             // lblNombre
             // 
             this.lblNombre.AutoSize = true;
-            this.lblNombre.Location = new System.Drawing.Point(86, 101);
+            this.lblNombre.Location = new System.Drawing.Point(34, 75);
             this.lblNombre.Name = "lblNombre";
             this.lblNombre.Size = new System.Drawing.Size(47, 13);
             this.lblNombre.TabIndex = 8;
@@ -54,25 +54,25 @@
             // lstMeses
             // 
             this.lstMeses.FormattingEnabled = true;
-            this.lstMeses.Location = new System.Drawing.Point(89, 232);
+            this.lstMeses.Location = new System.Drawing.Point(37, 164);
             this.lstMeses.Name = "lstMeses";
-            this.lstMeses.Size = new System.Drawing.Size(249, 121);
+            this.lstMeses.Size = new System.Drawing.Size(249, 238);
             this.lstMeses.TabIndex = 7;
             // 
             // btnGrabar
             // 
-            this.btnGrabar.Location = new System.Drawing.Point(254, 157);
+            this.btnGrabar.Location = new System.Drawing.Point(181, 115);
             this.btnGrabar.Name = "btnGrabar";
-            this.btnGrabar.Size = new System.Drawing.Size(84, 37);
+            this.btnGrabar.Size = new System.Drawing.Size(105, 37);
             this.btnGrabar.TabIndex = 6;
             this.btnGrabar.Text = "Grabar";
             this.btnGrabar.UseVisualStyleBackColor = true;
             // 
             // btnListar
             // 
-            this.btnListar.Location = new System.Drawing.Point(89, 157);
+            this.btnListar.Location = new System.Drawing.Point(37, 115);
             this.btnListar.Name = "btnListar";
-            this.btnListar.Size = new System.Drawing.Size(84, 37);
+            this.btnListar.Size = new System.Drawing.Size(105, 37);
             this.btnListar.TabIndex = 5;
             this.btnListar.Text = "listar";
             this.btnListar.UseVisualStyleBackColor = true;
@@ -81,7 +81,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(424, 450);
+            this.ClientSize = new System.Drawing.Size(336, 450);
             this.Controls.Add(this.txtNombre);
             this.Controls.Add(this.lblNombre);
             this.Controls.Add(this.lstMeses);

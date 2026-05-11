@@ -45,7 +45,7 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(231, 59);
+            this.label1.Location = new System.Drawing.Point(52, 42);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(40, 13);
             this.label1.TabIndex = 0;
@@ -54,7 +54,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(231, 94);
+            this.label2.Location = new System.Drawing.Point(52, 77);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(44, 13);
             this.label2.TabIndex = 1;
@@ -63,7 +63,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(231, 126);
+            this.label3.Location = new System.Drawing.Point(52, 109);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(39, 13);
             this.label3.TabIndex = 2;
@@ -71,30 +71,30 @@
             // 
             // txtCódigoCLiente
             // 
-            this.txtCódigoCLiente.Location = new System.Drawing.Point(419, 56);
+            this.txtCódigoCLiente.Location = new System.Drawing.Point(262, 39);
             this.txtCódigoCLiente.Name = "txtCódigoCLiente";
-            this.txtCódigoCLiente.Size = new System.Drawing.Size(199, 20);
+            this.txtCódigoCLiente.Size = new System.Drawing.Size(228, 20);
             this.txtCódigoCLiente.TabIndex = 3;
             // 
             // txtNombreCliente
             // 
-            this.txtNombreCliente.Location = new System.Drawing.Point(419, 91);
+            this.txtNombreCliente.Location = new System.Drawing.Point(172, 74);
             this.txtNombreCliente.Name = "txtNombreCliente";
-            this.txtNombreCliente.Size = new System.Drawing.Size(199, 20);
+            this.txtNombreCliente.Size = new System.Drawing.Size(318, 20);
             this.txtNombreCliente.TabIndex = 4;
             // 
             // txtDeudaCliente
             // 
-            this.txtDeudaCliente.Location = new System.Drawing.Point(419, 123);
+            this.txtDeudaCliente.Location = new System.Drawing.Point(262, 106);
             this.txtDeudaCliente.Name = "txtDeudaCliente";
-            this.txtDeudaCliente.Size = new System.Drawing.Size(199, 20);
+            this.txtDeudaCliente.Size = new System.Drawing.Size(228, 20);
             this.txtDeudaCliente.TabIndex = 5;
             // 
             // btnGrabarCliente
             // 
-            this.btnGrabarCliente.Location = new System.Drawing.Point(502, 166);
+            this.btnGrabarCliente.Location = new System.Drawing.Point(345, 149);
             this.btnGrabarCliente.Name = "btnGrabarCliente";
-            this.btnGrabarCliente.Size = new System.Drawing.Size(116, 23);
+            this.btnGrabarCliente.Size = new System.Drawing.Size(145, 23);
             this.btnGrabarCliente.TabIndex = 6;
             this.btnGrabarCliente.Text = "Grabar";
             this.btnGrabarCliente.UseVisualStyleBackColor = true;
@@ -107,9 +107,9 @@
             this.Código,
             this.Nombre,
             this.Deuda});
-            this.dgvClientes.Location = new System.Drawing.Point(212, 208);
+            this.dgvClientes.Location = new System.Drawing.Point(55, 191);
             this.dgvClientes.Name = "dgvClientes";
-            this.dgvClientes.Size = new System.Drawing.Size(433, 230);
+            this.dgvClientes.Size = new System.Drawing.Size(462, 230);
             this.dgvClientes.TabIndex = 7;
             // 
             // Código
@@ -131,7 +131,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(577, 450);
             this.Controls.Add(this.dgvClientes);
             this.Controls.Add(this.btnGrabarCliente);
             this.Controls.Add(this.txtDeudaCliente);
